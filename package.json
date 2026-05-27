@@ -2,8 +2,8 @@
   "name": "vatix-contract",
   "private": true,
   "scripts": {
-    "dev": "pnpm --filter web dev",
-    "build:web": "pnpm --filter web build",
+    "dev": "node init && pnpm --filter web dev",
+    "build:web": "node init && pnpm --filter web build",
     "lint:web": "pnpm --filter web lint",
     "issues:generate": "tsx scripts/generate-issues.ts",
     "issues:publish": "tsx scripts/generate-issues.ts --publish"
